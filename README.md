@@ -29,12 +29,11 @@ I'm a Senior Web Developer focusing on web applications. I like using react crea
 
 ### My Stats
 
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=JennerChen&show_icons=true&theme=highcontrast)](https://github.com/anuraghazra/github-readme-stats)
-
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=JennerChen)](https://github.com/stats-organization/github-stats-extended)
 
 ### My Skills
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JennerChen&show_icons=true&theme=highcontrast)](https://github.com/JennerChen/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=JennerChen&show_icons=true&theme=highcontrast)](https://github.com/JennerChen/github-readme-stats)
 
 
 ### Blog Posts
